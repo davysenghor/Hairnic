@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Nos Parfums — Hairnic</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="parfums, catalogue, homme, femme, boutique" name="keywords">
+    <meta content="Découvrez notre catalogue complet de parfums exclusifs pour homme et femme chez Hairnic." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="lottie-loader">
+            <div class="perfume-spinner">
+                <svg viewBox="0 0 80 120" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#C9A96E"/>
+                            <stop offset="100%" style="stop-color:#8B2252"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="30" y="5" width="20" height="15" rx="3" fill="#C9A96E" class="spinner-cap"/>
+                    <rect x="35" y="20" width="10" height="10" fill="#C9A96E" opacity="0.8"/>
+                    <rect x="15" y="30" width="50" height="75" rx="10" fill="url(#bottleGrad)" class="spinner-bottle"/>
+                    <rect x="25" y="40" width="30" height="40" rx="5" fill="rgba(255,255,255,0.15)" class="spinner-liquid"/>
+                </svg>
+                <div class="spinner-particles">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top" id="navbar-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light p-0" id="main-nav">
+                <a href="index.html" class="navbar-brand">
+                    <h2 class="text-white brand-name">Hairnic</h2>
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html#home" class="nav-item nav-link">Accueil</a>
+                        <a href="index.html#collection" class="nav-item nav-link">Collection</a>
+                        <a href="index.html#about" class="nav-item nav-link">À Propos</a>
+                        <a href="product.html" class="nav-item nav-link active">Nos Parfums</a>
+                        <a href="index.html#contact" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="https://wa.me/221708353504?text=Bonjour%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20vos%20parfums" 
+                       class="btn btn-whatsapp py-2 px-4 d-none d-lg-inline-block" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i>Commander
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid hero-header mb-5">
+        <div class="container text-center py-5">
+            <p class="hero-subtitle animated slideInDown">✦ Catalogue Complet ✦</p>
+            <h1 class="display-4 text-white mb-3 animated slideInDown" style="font-family: 'Playfair Display', serif; font-weight: 700;">Nos Parfums</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0 animated slideInDown" style="font-family: 'Montserrat', sans-serif;">
+                    <li class="breadcrumb-item"><a class="text-white" href="index.html">Accueil</a></li>
+                    <li class="breadcrumb-item text-rose-gold active" aria-current="page">Catalogue</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Products Start -->
+    <div class="container-fluid py-5" id="products">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="section-subtitle">✦ Collection Complète ✦</p>
+                <h1 class="section-title">Découvrez nos <span class="text-rose-gold">20 Fragrances</span></h1>
+                <p class="section-text mb-4">Parcourez notre collection d'exception pour trouver votre signature olfactive.</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="text-center mb-5 wow fadeIn" data-wow-delay="0.2s">
+                <div class="product-filter-tabs" id="product-filters">
+                    <button class="filter-tab active" data-filter="all">
+                        <i class="fas fa-th me-2"></i>Tous
+                    </button>
+                    <button class="filter-tab" data-filter="femme">
+                        <i class="fas fa-venus me-2"></i>Pour Elle
+                    </button>
+                    <button class="filter-tab" data-filter="homme">
+                        <i class="fas fa-mars me-2"></i>Pour Lui
+                    </button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="products-grid">
+                <!-- 1. Rose Éternelle -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.1s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-2.png" alt="Rose Éternelle"></div>
+                        <div class="product-badge">Bestseller</div>
+                        <a href="#" class="product-name">Rose Éternelle</a>
+                        <p class="product-notes">Rose de Damas, Pivoine, Musc Blanc</p>
+                        <h5 class="product-price">7 200 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Rose%20%C3%89ternelle" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 2. Élixir d'Or -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.2s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Élixir d'Or"></div>
+                        <div class="product-badge badge-homme">Bestseller</div>
+                        <a href="#" class="product-name">Élixir d'Or</a>
+                        <p class="product-notes">Oud, Cuir, Bois de Cèdre</p>
+                        <h5 class="product-price">8 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20%C3%89lixir%20d'Or" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 3. Velours de Jasmin -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.3s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Velours de Jasmin"></div>
+                        <div class="product-badge">Nouveau</div>
+                        <a href="#" class="product-name">Velours de Jasmin</a>
+                        <p class="product-notes">Jasmin, Fleur d'Oranger, Vanille</p>
+                        <h5 class="product-price">6 800 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Velours%20de%20Jasmin" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 4. Nuit Mystique -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.4s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Nuit Mystique"></div>
+                        <div class="product-badge badge-homme">Populaire</div>
+                        <a href="#" class="product-name">Nuit Mystique</a>
+                        <p class="product-notes">Bois de Santal, Vétiver, Épices</p>
+                        <h5 class="product-price">9 800 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Nuit%20Mystique" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 5. Fleur de Cerisier -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.1s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-2.png" alt="Fleur de Cerisier"></div>
+                        <div class="product-badge">Populaire</div>
+                        <a href="#" class="product-name">Fleur de Cerisier</a>
+                        <p class="product-notes">Cerise, Rose, Thé Vert</p>
+                        <h5 class="product-price">7 000 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Fleur%20de%20Cerisier" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 6. Ambre Noir -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.2s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Ambre Noir"></div>
+                        <div class="product-badge badge-homme">Nouveau</div>
+                        <a href="#" class="product-name">Ambre Noir</a>
+                        <p class="product-notes">Ambre, Patchouli, Fève Tonka</p>
+                        <h5 class="product-price">8 900 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Ambre%20Noir" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 7. Vanille Impériale -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.3s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Vanille Impériale"></div>
+                        <div class="product-badge">Prestige</div>
+                        <a href="#" class="product-name">Vanille Impériale</a>
+                        <p class="product-notes">Vanille Bourbon, Caramel, Musc</p>
+                        <h5 class="product-price">8 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Vanille%20Imp%C3%A9riale" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 8. Océan Frais -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.4s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Océan Frais"></div>
+                        <div class="product-badge badge-homme">Frais</div>
+                        <a href="#" class="product-name">Océan Frais</a>
+                        <p class="product-notes">Menthe, Notes Marines, Cèdre</p>
+                        <h5 class="product-price">6 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Oc%C3%A9an%20Frais" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 9. Nuit Dorée -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.1s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-2.png" alt="Nuit Dorée"></div>
+                        <div class="product-badge">Populaire</div>
+                        <a href="#" class="product-name">Nuit Dorée</a>
+                        <p class="product-notes">Iris, Patchouli, Ambre Doré</p>
+                        <h5 class="product-price">8 200 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Nuit%20Dor%C3%A9e" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 10. Bleu Intense -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.2s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Bleu Intense"></div>
+                        <div class="product-badge badge-homme">Nouveau</div>
+                        <a href="#" class="product-name">Bleu Intense</a>
+                        <p class="product-notes">Bergamote, Lavande, Ambre Gris</p>
+                        <h5 class="product-price">7 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Bleu%20Intense" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 11. Orchidée Noire -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.3s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Orchidée Noire"></div>
+                        <div class="product-badge">Sensuel</div>
+                        <a href="#" class="product-name">Orchidée Noire</a>
+                        <p class="product-notes">Orchidée, Épices, Chocolat Noir</p>
+                        <h5 class="product-price">9 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Orchid%C3%A9e%20Noire" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 12. Bois d'Argent -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.4s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Bois d'Argent"></div>
+                        <div class="product-badge badge-homme">Chic</div>
+                        <a href="#" class="product-name">Bois d'Argent</a>
+                        <p class="product-notes">Iris, Encens, Myrrhe, Bois</p>
+                        <h5 class="product-price">11 000 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Bois%20d'Argent" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 13. Pêche Sucrée -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.1s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-2.png" alt="Pêche Sucrée"></div>
+                        <div class="product-badge">Fruité</div>
+                        <a href="#" class="product-name">Pêche Sucrée</a>
+                        <p class="product-notes">Pêche, Abricot, Miel, Fleur blanche</p>
+                        <h5 class="product-price">6 200 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20P%C3%AAche%20Sucr%C3%A9e" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 14. Vétiver Royale -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.2s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Vétiver Royale"></div>
+                        <div class="product-badge badge-homme">Noble</div>
+                        <a href="#" class="product-name">Vétiver Royale</a>
+                        <p class="product-notes">Vétiver, Pamplemousse, Tabac</p>
+                        <h5 class="product-price">9 000 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20V%C3%A9tiver%20Royale" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 15. Musc Intime -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.3s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Musc Intime"></div>
+                        <div class="product-badge">Pur</div>
+                        <a href="#" class="product-name">Musc Intime</a>
+                        <p class="product-notes">Musc Blanc, Poudre de Riz, Rose</p>
+                        <h5 class="product-price">5 800 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Musc%20Intime" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 16. Cuir Fauve -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.4s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Cuir Fauve"></div>
+                        <div class="product-badge badge-homme">Sauvage</div>
+                        <a href="#" class="product-name">Cuir Fauve</a>
+                        <p class="product-notes">Cuir intense, Safran, Notes Boisées</p>
+                        <h5 class="product-price">10 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Cuir%20Fauve" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 17. Fleur d'Oranger -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.1s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-2.png" alt="Fleur d'Oranger"></div>
+                        <div class="product-badge">Frais</div>
+                        <a href="#" class="product-name">Fleur d'Oranger</a>
+                        <p class="product-notes">Néroli, Petit-grain, Miel blanc</p>
+                        <h5 class="product-price">6 500 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Fleur%20d'Oranger" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 18. Cardamome Noir -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.2s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Cardamome Noir"></div>
+                        <div class="product-badge badge-homme">Épicé</div>
+                        <a href="#" class="product-name">Cardamome Noir</a>
+                        <p class="product-notes">Cardamome, Poivre Noir, Oud</p>
+                        <h5 class="product-price">9 200 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Cardamome%20Noir" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 19. Amour de Vanille -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="femme" data-wow-delay="0.3s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-femme"><i class="fas fa-venus me-1"></i>Pour Elle</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-1.png" alt="Amour de Vanille"></div>
+                        <div class="product-badge">Gourmand</div>
+                        <a href="#" class="product-name">Amour de Vanille</a>
+                        <p class="product-notes">Vanille, Amande, Sucre roux</p>
+                        <h5 class="product-price">6 900 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Amour%20de%20Vanille" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+                <!-- 20. Impérial Cèdre -->
+                <div class="col-md-6 col-lg-3 wow fadeIn product-card" data-category="homme" data-wow-delay="0.4s">
+                    <div class="product-item text-center h-100 p-4">
+                        <div class="product-gender-badge gender-homme"><i class="fas fa-mars me-1"></i>Pour Lui</div>
+                        <div class="product-img-wrapper"><img class="img-fluid mb-4" src="img/product-perfume-3.png" alt="Impérial Cèdre"></div>
+                        <div class="product-badge badge-homme">Boisé</div>
+                        <a href="#" class="product-name">Impérial Cèdre</a>
+                        <p class="product-notes">Cèdre Atlas, Vétiver, Bergamote</p>
+                        <h5 class="product-price">8 000 DA</h5>
+                        <a href="https://wa.me/221708353504?text=Je%20souhaite%20commander%20Imp%C3%A9rial%20C%C3%A8dre" class="btn btn-whatsapp-product px-3 py-2" target="_blank"><i class="fab fa-whatsapp me-2"></i>Commander</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Products End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer-section" id="contact">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                    <a href="index.html" class="d-inline-block mb-3">
+                        <h1 class="footer-brand">Hairnic</h1>
+                    </a>
+                    <p class="footer-text">Votre destination pour les parfums de luxe en Algérie. Des fragrances authentiques et exclusives livrées chez vous.</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-square-footer me-2" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square-footer me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square-footer me-2" href=""><i class="fab fa-tiktok"></i></a>
+                        <a class="btn btn-square-footer me-2" href="https://wa.me/221708353504" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                    <h5 class="footer-heading">Contactez-Nous</h5>
+                    <p class="footer-contact"><i class="fas fa-map-marker-alt me-3"></i>Alger, Algérie</p>
+                    <p class="footer-contact"><i class="fas fa-phone-alt me-3"></i>+213 XXX XXX XXX</p>
+                    <p class="footer-contact"><i class="fab fa-whatsapp me-3"></i>+213 XXX XXX XXX</p>
+                    <p class="footer-contact"><i class="fas fa-envelope me-3"></i>contact@hairnic.com</p>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <h5 class="footer-heading">Nos Parfums</h5>
+                    <a class="btn btn-link-footer" href="#">Élixir d'Or</a>
+                    <a class="btn btn-link-footer" href="#">Rose Éternelle</a>
+                    <a class="btn btn-link-footer" href="#">Nuit Mystique</a>
+                    <a class="btn btn-link-footer" href="#">Collection Homme</a>
+                    <a class="btn btn-link-footer" href="#">Collection Femme</a>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
+                    <h5 class="footer-heading">Commander</h5>
+                    <p class="footer-text mb-4">Contactez-nous directement via WhatsApp pour passer votre commande en toute simplicité.</p>
+                    <a href="https://wa.me/221708353504?text=Bonjour%20je%20souhaite%20passer%20une%20commande" 
+                       class="btn btn-whatsapp-footer py-2 px-4" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i>Commander Maintenant
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">Hairnic</a>, Tous droits réservés.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="#">Accueil</a>
+                            <a href="#">Politique de confidentialité</a>
+                            <a href="#">FAQ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/221708353504?text=Bonjour%20!" 
+       class="whatsapp-float" target="_blank" title="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg back-to-top-btn btn-lg-square" id="back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
